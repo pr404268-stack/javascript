@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charsrt="UTF-8">
+<meta chatset ="viewport" content ="widht=device-width,initial scale 1.0">
+<title> basic java script</title>
+</head>
+<body>
+    <p id="sp">i am bca student </p>
+    <!-- it change the on touch me BCA STUDENT -->
+    <button onclick="pr()">touch me</button>
+ 
+    <!-- q4 change the name -->
+    <h3> q4 change the name</h3>
+    <p id="ps">my name is priya vishwakarma</p>
+    <!-- change the on click PRIYA VISHWAKARMA -->
+     <button onclick="p()">click me</button> 
+
+    
+     <!-- q1 change text button-->
+     <h3> q1 change the text</h3>
+     <p id="s">good morning</p>
+     <button onclick="pi()">change text</button>
+
+     <!-- q2 change the heading -->
+     <h3>q2 change the heading</h3>
+     <h1 id="j">HTML Tutorial</h1>
+     <button onclick="py()">click me</button>
+
+     <h3>q3</h3>
+    <div>   
+     <!-- q3 chage the multiple element -->
+     <h1 id="c1">simple paragraph</h1>
+     <p id="c"> JavaScript is the world's most popular programming language.</p>
+     <button onclick="pa()"> singleclick</button>
+    </div>
+     <br>
+
+    
+     <h3> q5 simple paragraph</h3>
+     <!-- q5 change the button text -->
+     <button id="c2" onclick="ap()">Click Me</button>
+     <br>
+      <br>
+
+      <h3>q6 different button </h3>
+     <!-- q6 multiple button -->
+      <p id="t"> click a button to see a greeting</p>
+      <button onclick="rp()">good morning</button>
+      <br>
+      <br>
+      <button onclick="rp()">good afternoon</button>
+      <br>
+       <br>
+      <button onclick="rp()">good evening </button>
+      <br>
+
+      <h3>q7 show the paragrph and empty the paragraph</h3>
+      <!-- q7 show the clear content-->
+       <div>
+        <p id="d"></p>
+        <button onclick="yp()">Show</button>
+        <button onclick="pi()">Clear</button>
+       </div>
+       <br>
+
+       <h3>q8 </h3>
+       <!-- q8 chanhe html content -->
+        <div id="o"></div>
+        <button onclick="p1">click me</button>
+    </body>
+<script>
+    // for ps id and change name type
+    // q4
+    
+    function p(){
+        document.getElementById('ps').innerHTML="PRIYA VISHWAKARMA";
+    }
+    // for sp id and change the text
+    function pr(){
+            document.getElementById('sp').innerHTML="BCA STUDENT"
+    }
+    // q1
+    function pi(){
+        document.getElementById('s').innerHTML="GOOD EVENING";   
+    }
+    // q2
+    function py(){
+        document.getElementById('j').innerHTML="JavaScript Tutorial"
+    }
+    // q3
+    function pa(){
+        document.getElementById('c').innerHTML="JAVASCRIPT IS THE WORLD'S MOST POPULAR PROGRAMMING LANGUAGE.";
+        document.getElementById('c1').innerHTML="SIMPLE PARAGRAPH";
+    }
+    // q5
+    function ap(){
+        document.getElementById('c2').innerHTML="Clicked Successgullys";
+    }
+    // q6
+    function rp(){
+          document.getElementById('t').innerHTML="ALL GOOD";  
+    }
+    // q7
+    function yp(){
+        document.getElementById('d').innerHTML="Welcome to the JavaScript";    
+    }
+    function ip(){
+          document.getElementById('d').innerHTML="";  
+    }
+    // q8
+    function p1(){
+        document.getElementById('o').innerHTML="";
+    }
+</script>
+</html>
